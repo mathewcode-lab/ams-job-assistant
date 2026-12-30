@@ -1,0 +1,31 @@
+# ---- PRIVATE: never commit these ----
+config.toml
+.env
+app_password*
+*.pdf
+!examples/*.pdf
+cv/*
+!cv/README.md
+data/*
+!data/.gitkeep
+sent_copies/
+apply_log.csv
+apply_online.csv
+jobs.csv
+jobs_new.html
+seen_jobs.txt
+
+# ---- Python ----
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+.DS_Store

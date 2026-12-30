@@ -1,0 +1,56 @@
+# Copy this file to config.toml and fill in YOUR details.
+# config.toml is private and ignored by git. Never commit it.
+
+[me]
+name  = "Your Name"
+email = "you@example.com"        # the Gmail address you send from
+phone = "+43 000 0000000"
+
+[search]
+postcodes = ["9500"]             # places to search (Austrian postcodes)
+keywords  = ["Zusteller", "Reinigung", "Küchenhilfe", "Lager"]
+scan_all  = true                 # also read every ad of the place, not only keyword hits
+max_pages = 20
+parallel  = 6                    # ads read at the same time (keep it <= 8)
+
+[send]
+enabled           = false        # sending is OFF until you set this to true
+daily_limit       = 10           # keep it small: it protects your email account
+delay_min         = 20           # seconds to wait between two emails
+delay_max         = 40
+resend_after_days = 14           # the same address gets another email only after this many days
+max_per_address   = 3
+
+[templates]
+application = "templates/application_de.txt"
+
+[paths]
+data_dir = "data"
+
+# One block per CV version. The FIRST profile whose keyword appears in the job title is used,
+# so put the most specific profile first.
+# IMPORTANT: write only things that are TRUE about you. Never invent experience.
+
+[[profiles]]
+name      = "kitchen"
+cv        = "cv/kitchen.pdf"
+keywords  = ["abwasch", "küchenhilf", "küchengehilf", "spül"]
+paragraph = "Ich verfüge über Erfahrung in der Küche (describe your real tasks here)."
+
+[[profiles]]
+name      = "cleaning"
+cv        = "cv/cleaning.pdf"
+keywords  = ["reinig", "housekeeping", "zimmerm"]
+paragraph = "Ich verfüge über Erfahrung in der Reinigung (describe your real tasks here)."
+
+[[profiles]]
+name      = "delivery"
+cv        = "cv/delivery.pdf"
+keywords  = ["zusteller", "fahrer", "kurier", "liefer"]
+paragraph = "Ich besitze den Führerschein B (add only licences you really have)."
+
+[[profiles]]
+name      = "general"
+cv        = "cv/general.pdf"
+keywords  = ["helfer", "hilfskraft", "hilfsarbeiter", "lager", "produktion"]
+paragraph = "Ich bin ein zuverlässiger und lernbereiter Mitarbeiter (describe yourself truthfully)."

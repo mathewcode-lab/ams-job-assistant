@@ -1,0 +1,12 @@
+Sehr geehrte Damen und Herren,
+
+mit großem Interesse habe ich Ihre Stellenanzeige „{job_title}“{order_ref} in der AMS-Jobbörse gelesen und bewerbe mich hiermit um diese Position.
+
+{repeat_line}{paragraph} Ich stehe Ihnen ab sofort zur Verfügung.
+
+Meinen Lebenslauf finden Sie im Anhang. Über eine Einladung zu einem persönlichen Gespräch freue ich mich sehr.
+
+Mit freundlichen Grüßen
+{name}
+Telefon: {phone}
+E-Mail: {email}
